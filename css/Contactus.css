@@ -1,0 +1,372 @@
+#contact_us_with_location
+{
+    display: flex;
+    height: 512px;
+    justify-content: space-between;
+}
+
+.contact_us_with_location_left
+{
+    height: 100%;
+    width: 32.9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact_us_with_location_right
+{
+    height: 100%;
+}
+
+.contact_us_with_location_top
+{
+    height: 17.1%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* .contact_us_with_location_middle{
+    height: 35.4%;
+} */
+
+.contact_us_with_location_bottom
+{
+    height: 68.8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bottom_contact_details
+{
+    height: 51.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.bottom_opening_time
+{
+    height: 28.9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.single_detail
+{
+    display: flex;
+    justify-content: flex-start;
+    gap: 8.5%;
+    /* align-items: center; */
+}
+
+.single_detail img 
+{
+    height: 27px;
+}
+
+.bottom_opening_time_timing_container
+{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bottom_opening_container_single_conatiner
+{
+    display: flex;
+    justify-content: flex-start;
+    gap: 7.6%;
+}
+
+
+.bottom_contact_details_line
+{
+    border: 0.5px solid #8A8A8A;
+}
+
+.contact_us_with_location_right
+{
+    width: 56.9%;
+}
+
+.contact_us_with_location_right img 
+{
+    height: 100%;
+    width: 100%;
+}
+
+
+#send_a_message_section
+{
+    background-color: #F4EEE4;
+    height: 676.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#send_a_message_section > div
+{
+    height: 68.63%;
+    width: 68.75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sendmessage_heading
+{
+    height: 21.9%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.message-form
+{
+    height: 65.26%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.message-form-sub-conatiner-first
+{
+    height: 72.4%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form-row
+{
+    height: 20.5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 6.68%;
+}
+
+.form-group
+{
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.form-group.full-width
+{
+    flex: 2;
+}
+
+input[type="text"],
+input[type="email"].email_contact_us_form,
+input[type="tel"] {
+    border: none;
+    border-bottom: 2px solid #cccccc;
+    background: transparent;
+    padding: 0px 10px;
+    transition: border-color 0.2s;
+}
+
+label
+{
+    color: #121D2769;
+}
+
+input:focus {
+    border-bottom: 2px solid #cccccc; /* keep same border color as unfocused */
+    outline: none;
+}
+
+.submit-bt
+{   
+    height: 16%;
+    width: 18.8%;
+    padding: 0px;
+    background-color: #121D27;
+    color: white;
+    border: none;
+}
+
+.heading_second_p
+{
+    width: 70.9%;
+}
+
+
+@media (max-width:1200px) {
+    #contact_us_with_location
+    {
+        height: 434px;
+    }
+    #send_a_message_section
+    {
+        height: 574.4px;
+    }
+    .single_detail img
+    {
+        height: 22px;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 10.1px;
+    }
+}
+
+
+@media (max-width:1024px) {
+    #contact_us_with_location
+    {
+        height: 368.4px;
+    }
+    #send_a_message_section
+    {
+        height: 487.6px;
+    }
+    .single_detail img
+    {
+        height: 18.6px;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 8.5px;
+    }
+}
+
+
+@media (max-width:768px) {
+    #contact_us_with_location
+    {
+        height: 312.77px;
+    }
+    #send_a_message_section
+    {
+        height: 413.9px;
+    }
+    .single_detail img
+    {
+        height: 15.8px;
+    }
+
+    .heading_second_p
+    {
+        width: 80%;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 7.2px;
+    }
+}
+
+
+@media (max-width:560px) {
+    #contact_us_with_location
+    {
+        height: 265.5px;
+    }
+    #send_a_message_section
+    {
+        height: 351.4px;
+    }
+    .single_detail img
+    {
+        height: 13.4px;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 6.1px;
+    }
+}
+
+
+@media (max-width:480px) {
+    #contact_us_with_location
+    {
+        height: 188px;
+    }
+    #send_a_message_section
+    {
+        height: 298px;
+    }
+    .single_detail img
+    {
+        height: 11.3px;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 4.9px;
+    }
+    .contact_us_with_location_left
+    {
+        width: 40%;
+    }
+}
+
+
+@media (max-width:375px) {
+    #contact_us_with_location
+    {
+        height: 163px;
+    }
+    #send_a_message_section
+    {
+        height: 279px;
+    }
+    .single_detail img
+    {
+        height: 9.8px;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 4px;
+    }
+    .contact_us_with_location_left
+    {
+        width: 40%;
+    }
+    .contact_us_with_location_top
+    {
+        height: 19.65%;
+    }
+    .contact_us_with_location_bottom
+    {
+        height: 71.35%;
+    }
+
+    .heading_second_p
+    {
+        width: 100%;
+    }
+}
+
+
+@media (max-width:320px) {
+    #contact_us_with_location
+    {
+        height: 142px;
+    }
+    #send_a_message_section
+    {
+        height: 237px;
+    }
+    .single_detail img
+    {
+        height: 8.5;
+    }
+    .bottom_opening_time_timing_container
+    {
+        gap: 2px;
+    }
+}

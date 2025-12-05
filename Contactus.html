@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="./css/Contactus.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bellefair&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="info-section"></div>
+
+    <div id="header-section"></div>
+
+    <div id="intro_about_us_section"></div>
+
+    <div id="contact_us_with_location" class="all-div-padding margin_bottom_125">
+        <div class="contact_us_with_location_left">
+            <div class="contact_us_with_location_top">
+                <p class="text_size_18P33 left-align" style="color: #C5A572;">CONTACT US</p>
+                <p class="text_size_37P5 font_type_Two left-align">Get In Touch</p>
+            </div>
+            <div class="contact_us_with_location_bottom">
+                <div class="bottom_contact_details">
+                    <div class="single_detail">
+                        <img src="./img/location.png" alt="location image">
+                        <p class="text_size_20P"
+                            style="color: #121D27;opacity: 0.65; line-height: 1.41; font-weight: 550;">2839 Old Dear
+                            Lane New York, <br> NY 10013 United States</p>
+                    </div>
+                    <div class="single_detail">
+                        <img src="./img/phone-call.png" alt="phone-call image">
+                        <p class="text_size_20P" style="color: #121D27;opacity: 0.65; font-weight: 550;">+ (0712) 819 79
+                            555</p>
+                    </div>
+                    <div class="single_detail">
+                        <img src="./img/email.png" alt="emial image">
+                        <p class="text_size_20P" style="color: #121D27;opacity: 0.65; font-weight: 550;">info@havnor.com
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bottom_contact_details_line">
+
+                </div>
+                <div class="bottom_opening_time">
+                    <p class="text_size_20P" style="color: #121D27;font-weight: 600;">Opening Hours</p>
+                    <div class="bottom_opening_time_timing_container">
+                        <div class="bottom_opening_container_single_conatiner text_size_18P33"
+                            style="color: #121D27; opacity: 0.79;">
+                            <p>Mon - Fri</p>
+                            <p style="font-weight: 550;">09:00 AM - 08:00 PM</p>
+                        </div>
+                        <div class="bottom_opening_container_single_conatiner text_size_18P33"
+                            style="color: #121D27; opacity: 0.79;">
+                            <p>Sat - Sun</p>
+                            <p style="font-weight: 550;">09:00 AM - 05:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact_us_with_location_right">
+            <img src="./img/Screenshot 2025-10-01 101330.png" alt="map image">
+        </div>
+    </div>
+
+
+    <div id="send_a_message_section" class="margin_bottom_125 all-div-margin">
+        <div>
+            <div class="sendmessage_heading">
+                <p class="text_size_26P6 font_type_Two" style="color: #C5A572; text-align: center;">SEND A MESSAGE</p>
+                <p class="text_size_16P6 heading_second_p" style="color: #000000; opacity: 0.79; text-align: center; line-height: 1.7;">
+                    Do you have anything in your mind to tell us? please don't hesitate to get in touch to us via
+                    our contact form.</p>
+            </div>
+
+            <form class="message-form">
+                <div class="message-form-sub-conatiner-first">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="text_size_18P33">Name *</label>
+                            <input type="text"  class="text_size_16P6" required>    
+                        </div>
+                        <div class="form-group">
+                            <label class="text_size_18P33">E-mail *</label>
+                            <input type="email"  class="text_size_16P6 email_contact_us_form" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="text_size_18P33">Phone *</label>
+                            <input type="tel" class="text_size_16P6" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="text_size_18P33">Subject *</label>
+                            <input type="text" class="text_size_16P6" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <label class="text_size_18P33">Notes</label>
+                            <input type="text" class="text_size_16P6">
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="submit-bt text_size_16P6">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <div id="footer-section"></div>
+
+    <script src="./js/include.js"></script>
+    <script>
+        includeHTML("info-section", "InfoSection.html");
+        includeHTML("header-section", "Header.html");
+        includeHTML("footer-section", "Footer.html");
+        // includeHTML("team-member","./sections/Meet_Our_Team_Section/MeetTeam.html");
+        // includeHTML("take-a-tour","./sections/Take_Tour/taketour.html");
+        renderIntroSection("intro_about_us_section", "../img/footerbg.png", "Contact Us", "Home / Contact Us");
+        // renderIntroSection("intro-section", "../img/contactbg.png", "Contact Us", "Home / Contact");
+    </script>
+    </script>
+</body>
+
+</html>

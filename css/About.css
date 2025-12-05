@@ -1,0 +1,607 @@
+p
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+.our_story_aboutus
+{
+    height: 521px;
+    margin-bottom: 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.top_heading
+{
+    font-size: 18.3px;
+    color: #C5A572;
+    /* margin-bottom: 21.2px; */
+    text-align: center;
+}
+
+.top_intro
+{
+    /* font-size: 37.5px; */
+    text-align: center;
+}
+
+.our_story_aboutus_bottom
+{
+    height: 73.5%;
+    /* height: 383px; */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.our_story_aboutus_bottom_subcontainer
+{
+    width: 45.5%;
+    height: 100%;
+    border: 1px solid #C5A572;
+    padding: 50.9px 2.4%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.story_paragrah
+{
+    color: #121D27;
+}
+
+
+.Every_day
+{
+    height: 324px;
+    width: 100%;
+    background-color: #F4EEE4;
+    display: flex;
+    align-items: center;
+    margin-bottom: 125px;
+}
+
+.Every_day_container
+{
+    height: 54.7%;
+    width: 100%;
+    display: flex;
+}
+
+.Every_day_sub_container_one
+{
+    height: 100%;
+    width: 25.87%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.Every_day_left_heading
+{
+    width: 83.5%;
+    letter-spacing: 0.9px;
+    color: #121D27;
+    opacity: 1;
+    line-height: 1.44;
+}
+.border_right_about_us
+{
+    border-right: 0.5px solid #C5A572 ;
+}
+
+.Every_day_sub_container_two
+{
+    width: 24.72%;
+    height: 100%;
+}
+
+.Every_day_content
+{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.single_number
+{
+    font-size: 40px;
+}
+
+.underline_of_number
+{
+    height: 6.2%;
+    width: 11.41%;
+    background-color: black;
+}
+
+.Every_day_content > div
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 27.5%;
+}
+
+.Every_day_content > img
+{
+    height: 27.7%;
+}
+
+.text_under_number
+{
+    letter-spacing: 0.5px;
+    color: #121D27;
+    opacity: 0.65;
+}
+
+
+.about_us_section_with_image
+{
+    height: 455px;
+    width: 100%;
+    position: relative;
+    margin-bottom: 125px;
+}
+.about_us_section_with_image img
+{
+    height: 100%;
+    width: 100%;
+}
+.about_us_section_with_image > div
+{
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.our_specialities_section
+{
+    height: 668px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 137px;
+}
+
+
+.our_specialities_section_bottom
+{
+    height: 76.74%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.our_specialities_container
+{
+    height: 100%;
+    width: 31%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.our_specialities_container img 
+{
+    height: 62.74%;
+}
+
+.specialities_text_div
+{
+    height: 29%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.specialities_text_div_heading
+{
+    /* font-size: 33.33px; */
+    color: #121D27;
+    text-align: center;
+}
+
+
+.our_standards_section
+{
+    height: 631px;
+    background-color: #F4EEE4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 153px;
+}
+
+.our_standards_section_container
+{
+    height: 66.4%;
+    width: 93.05%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.our_standards_section_bottom
+{
+    height: 67.2%;
+    width: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+}
+
+.standards_common_section
+{
+    width: 28.57%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.standards_common_section_top
+{
+    height: 57.42%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.our_standard_number
+{
+    letter-spacing: 2.46px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.our_standard_content
+{
+    height: 35.4%;
+    /* font-size: 16.6px; */
+    letter-spacing: 0.6px;
+    line-height: 2;
+    color: #121D27;
+    opacity: 0.61;
+    text-align: center;
+    font-weight: 600;
+    overflow-y: hidden;
+}
+
+
+
+.our_standard_heading{
+    /* font-size: 20.8px; */
+    letter-spacing: 0.75px;
+    line-height: 1.6;
+    color: #121D27;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: 600;
+}
+
+
+
+@media (max-width:1200px) {
+
+    .our_story_aboutus
+    {
+        height: 442px;
+        margin-bottom: 54.4px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 43.2px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 275px;
+        margin-bottom: 106px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 386.3px;
+        margin-bottom: 106px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 567px;
+        margin-bottom: 116px;
+    }
+
+    .our_standards_section
+    {
+        height: 535.7px;
+        margin-bottom: 129.9px;
+    }
+}
+
+
+@media (max-width:1024px) {
+
+    .our_story_aboutus
+    {
+        height: 375.3px;
+        margin-bottom: 46.2px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 36.7px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 233px;
+        margin-bottom: 90px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 328px;
+        margin-bottom: 90px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 481px;
+        margin-bottom: 98.5px;
+    }
+
+    .our_standards_section
+    {
+        height: 454.8px;
+        margin-bottom: 110px;
+    }
+}
+
+
+
+@media (max-width:768px) {
+
+    .our_story_aboutus
+    {
+        height: 318.6px;
+        margin-bottom: 39px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 31.2px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 197.8px;
+        margin-bottom: 76.4px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 298.5px;
+        margin-bottom: 76.4px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 408.4px;
+        margin-bottom: 83.6px;
+    }
+
+    .our_standards_section
+    {
+        height: 386px;
+        margin-bottom: 93.4px;
+    }
+}
+
+
+@media (max-width:768px) {
+
+
+    .our_story_aboutus
+    {
+        height: 318.6px;
+        margin-bottom: 39px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 31.2px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 197.8px;
+        margin-bottom: 76.4px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 298.5px;
+        margin-bottom: 76.4px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 408.4px;
+        margin-bottom: 83.6px;
+    }
+
+    .our_standards_section
+    {
+        height: 386px;
+        margin-bottom: 93.4px;
+    }
+}
+
+
+@media (max-width:560px) {
+
+    .our_story_aboutus
+    {
+        height: 270.5px;
+        margin-bottom: 33.11px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 26.4px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 167.9px;
+        margin-bottom: 64.8px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 253.4px;
+        margin-bottom: 64.8px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 346.7px;
+        margin-bottom: 70.9px;
+    }
+
+    .our_standards_section
+    {
+        height: 327.7px;
+        margin-bottom: 79.3px;
+    }
+}
+
+
+@media (max-width:480px) {
+
+    .our_story_aboutus
+    {
+        height: 229.6px;
+        margin-bottom: 28.11px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 22.4px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 142.5px;
+        margin-bottom: 55px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 215px;
+        margin-bottom: 55px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 294.4px;
+        margin-bottom: 60.2px;
+    }
+
+    .our_standards_section
+    {
+        height: 278.2px;
+        margin-bottom: 60.2px;
+    }
+}
+
+
+
+
+@media (max-width:375px) {
+
+    .our_story_aboutus
+    {
+        height: 212.3px;
+        margin-bottom: 25.9px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 20.7px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 131.7px;
+        margin-bottom: 50.8px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 198.7px;
+        margin-bottom: 50.8px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 272.2px;
+        margin-bottom: 55.65px;
+    }
+
+    .our_standards_section
+    {
+        height: 257.2px;
+        margin-bottom: 55.65px;
+    }
+}
+
+
+
+@media (max-width:320px) {
+
+    .our_story_aboutus
+    {
+        height: 196px;
+        margin-bottom: 23px;
+    }
+    
+    .our_story_aboutus_bottom_subcontainer
+    {
+        padding: 19px 2.4%;
+    }
+
+    .Every_day
+    {
+        height: 121px;
+        margin-bottom: 46px;
+    }
+
+    .about_us_section_with_image
+    {
+        height: 183px;
+        margin-bottom: 46px;
+    }
+
+    .our_specialities_section 
+    {
+        height: 251px;
+        margin-bottom: 51px;
+    }
+
+    .our_standards_section
+    {
+        height: 237px;
+        margin-bottom: 51px;
+    }
+}
+

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/Gallery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bellefair&display=swap" rel="stylesheet"
+</head>
+<body>
+    <div id="info-section"></div>
+
+    <div id="header-section"></div>
+
+    <div id="intro_about_us_section"></div>
+
+
+    <div class="filter-menu all-div-padding">
+        <button class="filter-btn text_size_18P33 active" data-filter="all">All</button>
+        <button class="filter-btn text_size_18P33"  data-filter="food">Food</button>
+        <button class="filter-btn text_size_18P33" data-filter="interior">Café Interior</button>
+        <button class="filter-btn text_size_18P33" data-filter="italian">Italian Food</button>
+        <button class="filter-btn text_size_18P33" data-filter="nonveg">Non-Veg Food</button>
+        <button class="filter-btn text_size_18P33" data-filter="veg">Vegetarian</button>
+        <button class="filter-btn text_size_18P33" data-filter="events">Events / Celebration</button>
+    </div>
+
+    <div class="gallery all-div-padding">
+        <div class="gallery-item food nonveg">
+            <img src="./img/gallery/g10.png" alt="Grilled Roast Meat">
+            <p class="text_size_25 font_type_Two">Grilled Roast Meat</p>
+        </div>
+    
+        <div class="gallery-item food nonveg">
+            <img src="img/gallery/g3.png" alt="Ginger Chicken Kabob">
+            <p class="text_size_25 font_type_Two">Ginger Chicken Kabob</p>
+        </div>
+    
+        <div class="gallery-item food nonveg">
+            <img src="img/gallery/g6.png" alt="Tandoori Fish">
+            <p class="text_size_25 font_type_Two">Tandoori Fish</p>
+        </div>
+    
+        <div class="gallery-item interior events">
+            <img src="img/gallery/g11.png" alt="Cafe Interior">
+            <p class="text_size_25 font_type_Two">Café Interior</p>
+        </div>
+    
+        <div class="gallery-item events">
+            <img src="img/gallery/g9.png" alt="Celebration">
+            <p class="text_size_25 font_type_Two">Celebration Event</p>
+        </div>
+
+        <div class="gallery-item interior">
+            <img src="img/gallery/g13.png" alt="Indoors">
+            <p class="text_size_25 font_type_Two">Indoors</p>
+        </div>
+
+        <div class="gallery-item food italian veg">
+            <img src="img/gallery/g5.png" alt="Grilled Potato Pizza">
+            <p class="text_size_25 font_type_Two">Grilled Potato Pizza</p>
+        </div>
+
+        <div class="gallery-item food nonveg">
+            <img src="img/gallery/g8.png" alt="Mexican Cheese Burger">
+            <p class="text_size_25 font_type_Two">Mexican Cheese Burger</p>
+        </div>
+
+        <div class="gallery-item food veg">
+            <img src="img/gallery/g2.png" alt="Raspberry Cupcake Dessert">
+            <p class="text_size_25 font_type_Two">Raspberry Cupcake Dessert</p>
+        </div>
+
+        <div class="gallery-item food">
+            <img src="img/gallery/g7.png" alt="little India Cosmo">
+            <p class="text_size_25 font_type_Two">little India Cosmo</p>
+        </div>
+
+        <div class="gallery-item food nonveg">
+            <img src="img/gallery/g4.png" alt="American Grilled Chiken">
+            <p class="text_size_25 font_type_Two">American Grilled Chiken</p>
+        </div>
+
+
+
+        <div class="gallery-item food nonveg">
+            <img src="img/gallery/g1.png" alt="Mexican Cheese Roll">
+            <p class="text_size_25 font_type_Two">Mexican Cheese Roll</p>
+        </div>
+    </div>
+
+    
+    <div class="button-container all-div-padding margin_bottom_125">
+        <button class="view-more-button text_size_21P6">View More</button>
+    </div>
+
+    <div id="footer-section"></div>
+    <script src="./js/include.js"></script>
+    <script>
+        includeHTML("info-section", "InfoSection.html");
+        includeHTML("header-section","Header.html");
+        includeHTML("footer-section","Footer.html");
+        // includeHTML("team-member","./sections/Meet_Our_Team_Section/MeetTeam.html");
+        // includeHTML("take-a-tour","./sections/Take_Tour/taketour.html");
+        renderIntroSection("intro_about_us_section", "../img/footerbg.png", "Take A tour", "Home / Gallery");
+        // renderIntroSection("intro-section", "../img/contactbg.png", "Contact Us", "Home / Contact");
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs</title>
+    <link rel="stylesheet" href="./css/OurServices.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./sections/RegesterNowSection/register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bellefair&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="info-section"></div>
+
+    <div id="header-section"></div>
+
+    <div id="intro_about_us_section"></div>
+
+    <div class="event_heading_main all-div-padding margin_bottom_80">
+        <div class="event_heading_main_left">
+            <p class="text_size_18P33 left-align our_service_text">Our Services</p>
+            <p class="text_size_40P left-align font_type_Two we_hold_eventText">We Hold Events</p>
+        </div>
+        <div class="event_heading_main_right">
+            <p class="text_size_16P6 left-align" style="color: #000000;opacity: 0.59; line-height: 1.85;">Iste sed saepe animi magnam voluptatibus voluptatibus natus quaerat. Sit sunt id rem. Doloribus et quam et tempora veritatis praesentium vero. Tempora repudiandae quia</p>
+        </div>        
+    </div>
+
+
+    <div id="card_with_right_image_one"></div>
+    <div id="card_with_left_image_one"></div>
+    
+    <div id="card_with_right_image_two"></div>
+    <div id="card_with_left_image_two"></div>
+    
+    <div id="card_with_right_image_three"></div>
+    <div id="card_with_left_image_three"></div>
+
+
+    <div class="our_service_bottom_hero margin_top_145 margin_bottom_145" >
+        <p class="text_size_33P33 font_type_Two">With A Full Range Of Event Management Service And Super Menu, Our Client Achieve <span style="color:  #C5A572;">Successful</span> And Prosperous Events!</p>
+        <button class="read_more_button_our_service text_size_21P6">Read More</button>
+    </div>
+
+
+    <div id="take_a_tour_version_two_section"></div>
+
+    <div id="register_now_section"></div>
+
+    <div id="footer-section"></div>
+
+    
+
+    <script src="./js/include.js"></script>
+    <script>
+        includeHTML("info-section", "InfoSection.html");
+        includeHTML("header-section","Header.html");
+        includeHTML("footer-section","Footer.html");
+        includeHTML("register_now_section","./sections/RegesterNowSection/register.html");
+        // includeHTML("team-member","./sections/Meet_Our_Team_Section/MeetTeam.html");
+        // includeHTML("take-a-tour","./sections/Take_Tour/taketour.html");
+        renderIntroSection("intro_about_us_section", "../img/footerbg.png", "Our Services", "Home / Services");
+
+
+        renderTakeATourSectionVersionTwo("take_a_tour_version_two_section");
+
+        renderCardSection(
+            "card_with_right_image_one",                               
+            "./img/services/wedding-rings.svg",             
+            "Wedding Events",                               
+            "./img/services/commonicon.svg",                
+            "Explicabo laborum facilis cupiditate sunt ducimus cupiditate quos. Quia ad vel et qui voluptas praesentium. Rerum eos cum. Sit quia quasi distinctio repellat in pariatur sit.", // paragraph
+            "./img/services/ser1.png"                       
+        );
+
+        
+        renderCardSectionWhichHasLeftImage(
+            "card_with_left_image_one",                               
+            "./img/services/restauranticon.svg",             
+            "Holiday Parties",                               
+            "./img/services/commonicon.svg",                
+            "Consequatur necessitatibus fugit sint. Facere aut aut commodi aut. Laudantium enim facere repellendus quod amet. Blanditiis et doloribus modi dolor voluptatibus ea.", // paragraph
+            "./img/services/ser2.png"
+        );
+
+
+        renderCardSection(
+            "card_with_right_image_two",                               
+            "./img/services/birthday-cakeicon.svg",             
+            "Birthday Parties",                               
+            "./img/services/commonicon.svg",                
+            "Unde sapiente aut molestias est voluptate autem molestiae blanditiis ullam. Quas non at qui est beatae omnis aliquam non iure. Neque qui soluta itaque nostrum vitae aut unde.", // paragraph
+            "./img/services/ser3.png"                       
+        );
+
+
+        renderCardSectionWhichHasLeftImage(
+            "card_with_left_image_two",                               
+            "./img/services/bar.svg",             
+            "Social Events",                               
+            "./img/services/commonicon.svg",                
+            "Nostrum voluptas illo iusto ut. Et dolor ab sit earum ut. Quo et sapiente non voluptatem est facere et dicta. Esse modi libero saepe id et et. Voluptates unde nihil error", // paragraph
+            "./img/services/ser4.png"
+        );
+
+
+        renderCardSection(
+            "card_with_right_image_three",                               
+            "./img/services/cheersicon.svg",             
+            "Corporate Events",                               
+            "./img/services/commonicon.svg",                
+            "Officiis rerum aliquam rem. Minus sed omnis sed suscipit. Voluptatum natus aut minus qui id est et corporis maxime. Nihil est beatae dolorem qui similique.", // paragraph
+            "./img/services/ser5.png"                       
+        );
+
+
+        renderCardSectionWhichHasLeftImage(
+            "card_with_left_image_three",                               
+            "./img/services/outline.svg",             
+            "Private Party",                               
+            "./img/services/commonicon.svg",                
+            "Nulla nihil magni sed iste unde nam id. Aut nesciunt deserunt eveniet in et similique laudantium eos amet. Neque minus autem nulla. Dolor voluptates recusandae voluptatum.", // paragraph
+            "./img/services/ser6.png"
+        );
+        // renderIntroSection("intro-section", "../img/contactbg.png", "Contact Us", "Home / Contact");
+    </script>
+</body>
+</html>
